@@ -11,7 +11,7 @@ The client communicates with a university-hosted server that handles key storage
 - `cs411phase2/` - Phase 2: X3DH protocol
 - `cs411phase3/` - Phase 3: PQXDH protocol + conference keying
 
-In each folder, the `*_Basics` file is the instructor-provided starter code (API wrappers), and the main `Client_Phase*.py` is my full implementation. The `sample_run_*.txt` files show the expected outputs.
+
 
 ## Phase 2 - X3DH Key Exchange
 
