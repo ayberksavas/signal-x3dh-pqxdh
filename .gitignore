@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Runtime key files (contain private keys - do not commit)
+identity_key.txt
+spk_key.txt
+otk_keys.json
+pqotk_keys.json
+
+# Submission archives
+*.zip
+
+# IDE
+.vscode/
+.idea/
+
+# Instructor-provided starter/example code
+*_Basics*.py
+kyber_example.py
+
+# Assignment PDFs
+*.pdf
+
+# Phase 1 code (not part of final project)
+Client_Phase1.py
+
+# Phase 2 code misplaced in phase 3 folder
+cs411phase3/Client_Phase2.py
+
+# Sample run outputs
+sample_run_*.txt
